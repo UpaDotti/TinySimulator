@@ -1,6 +1,6 @@
 #pragma once
 #include <string>
-#include "image.h"
+#include "render/image.h"
 
 // 画像を PPM（P3 形式）の文字列にする
 std::string to_ppm(const Image &image);

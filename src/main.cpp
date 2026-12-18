@@ -1,11 +1,11 @@
 #include <iostream>
-#include "image.h"
-#include "vector3.h"
-#include "matrix4.h"
-#include "camera.h"
-#include "rasterizer.h"
-#include "projection.h"
-#include "ppm.h"
+#include "render/image.h"
+#include "math/vector3.h"
+#include "math/matrix4.h"
+#include "render/camera.h"
+#include "render/rasterizer.h"
+#include "render/projection.h"
+#include "render/ppm.h"
 
 int main()
 {

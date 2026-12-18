@@ -1,6 +1,6 @@
 #include <fstream>
 #include <sstream>
-#include "ppm.h"
+#include "render/ppm.h"
 
 // 画像を PPM（P3 形式）の文字列にする
 std::string to_ppm(const Image &image)

@@ -1,5 +1,5 @@
 #include <cmath>
-#include "quaternion.h"
+#include "math/quaternion.h"
 
 // 軸と角度（ラジアン）から作る
 Quaternion axis_angle(const Vector3 &axis, float angle)

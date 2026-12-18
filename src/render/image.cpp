@@ -1,6 +1,6 @@
 #include <cstdint>
 #include <vector>
-#include "image.h"
+#include "render/image.h"
 
 // 全画素を黒で作る
 Image::Image(int width, int height)

@@ -1,4 +1,4 @@
-#include "matrix4.h"
+#include "math/matrix4.h"
 
 // 単位行列
 Matrix4 identity()

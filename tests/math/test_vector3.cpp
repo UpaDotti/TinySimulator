@@ -1,5 +1,5 @@
-#include "vector3.h"
-#include "test_utils.h"
+#include "math/vector3.h"
+#include "../test_utils.h"
 
 int main()
 {

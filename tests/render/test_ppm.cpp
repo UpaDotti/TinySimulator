@@ -1,6 +1,6 @@
 #include <string>
-#include "image.h"
-#include "ppm.h"
+#include "render/image.h"
+#include "render/ppm.h"
 
 int main()
 {

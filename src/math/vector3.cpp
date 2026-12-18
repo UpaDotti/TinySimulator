@@ -1,5 +1,5 @@
 #include <cmath>
-#include "vector3.h"
+#include "math/vector3.h"
 
 // ベクトルの合成
 Vector3 add(const Vector3 &left, const Vector3 &right)

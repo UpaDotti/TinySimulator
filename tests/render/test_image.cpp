@@ -1,4 +1,4 @@
-#include "image.h"
+#include "render/image.h"
 
 // 色が同じか確かめる（色は整数なので許容誤差なしで比べる）
 bool is_same_color(Color actual, Color expected)

@@ -1,4 +1,4 @@
-#include "rasterizer.h"
+#include "render/rasterizer.h"
 
 // 点 p が辺 a→b のどちら側にあるか
 float edge_function(const Vector3 &a, const Vector3 &b, const Vector3 &p)

@@ -1,6 +1,6 @@
 #pragma once
-#include "vector3.h"
-#include "matrix4.h"
+#include "math/vector3.h"
+#include "math/matrix4.h"
 
 // NDCの点を、画面の画素の位置に変える
 Vector3 ndc_to_screen(const Vector3 &ndc, int width, int height);

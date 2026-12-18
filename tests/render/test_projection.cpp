@@ -1,6 +1,6 @@
-#include "camera.h"
-#include "projection.h"
-#include "test_utils.h"
+#include "render/camera.h"
+#include "render/projection.h"
+#include "../test_utils.h"
 
 int main()
 {

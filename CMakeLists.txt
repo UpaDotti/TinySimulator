@@ -19,7 +19,9 @@ endif()
 # ===== ビルド =====
 
 # コードをライブラリにまとめる
-add_library(math_utils src/math_utils.cpp src/vector3.cpp src/matrix4.cpp src/quaternion.cpp src/camera.cpp src/image.cpp src/ppm.cpp src/rasterizer.cpp src/projection.cpp)
+add_library(math_utils
+    src/math/math_utils.cpp src/math/vector3.cpp src/math/matrix4.cpp src/math/quaternion.cpp
+    src/render/camera.cpp src/render/image.cpp src/render/ppm.cpp src/render/rasterizer.cpp src/render/projection.cpp)
 
 # ヘッダーを簡単に見つけられるようにする
 target_include_directories(math_utils PUBLIC src)
@@ -29,15 +31,15 @@ add_executable(rasterizer src/main.cpp)
 target_link_libraries(rasterizer PRIVATE math_utils)
 
 # テスト用のプログラムを作る
-add_executable(test_math_utils tests/test_math_utils.cpp)
-add_executable(test_vector3 tests/test_vector3.cpp)
-add_executable(test_matrix4 tests/test_matrix4.cpp)
-add_executable(test_quaternion tests/test_quaternion.cpp)
-add_executable(test_camera tests/test_camera.cpp)
-add_executable(test_image tests/test_image.cpp)
-add_executable(test_ppm tests/test_ppm.cpp)
-add_executable(test_rasterizer tests/test_rasterizer.cpp)
-add_executable(test_projection tests/test_projection.cpp)
+add_executable(test_math_utils tests/math/test_math_utils.cpp)
+add_executable(test_vector3 tests/math/test_vector3.cpp)
+add_executable(test_matrix4 tests/math/test_matrix4.cpp)
+add_executable(test_quaternion tests/math/test_quaternion.cpp)
+add_executable(test_camera tests/render/test_camera.cpp)
+add_executable(test_image tests/render/test_image.cpp)
+add_executable(test_ppm tests/render/test_ppm.cpp)
+add_executable(test_rasterizer tests/render/test_rasterizer.cpp)
+add_executable(test_projection tests/render/test_projection.cpp)
 
 # ライブラリと繋ぐ
 target_link_libraries(test_math_utils PRIVATE math_utils)

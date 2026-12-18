@@ -1,4 +1,4 @@
-#include "math_utils.h"
+#include "math/math_utils.h"
 
 // 3を二乗して9を返すか確認
 int main()

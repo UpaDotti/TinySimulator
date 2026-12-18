@@ -1,6 +1,6 @@
-#include "image.h"
-#include "rasterizer.h"
-#include "test_utils.h"
+#include "render/image.h"
+#include "render/rasterizer.h"
+#include "../test_utils.h"
 
 // 色が同じか確かめる（色は整数なので許容誤差なしで比べる）
 bool is_same_color(Color actual, Color expected)

@@ -1,6 +1,6 @@
 #pragma once
-#include "vector3.h"
-#include "matrix4.h"
+#include "math/vector3.h"
+#include "math/matrix4.h"
 
 // クォータニオン
 struct Quaternion

@@ -1,6 +1,6 @@
 #pragma once
-#include "vector3.h"
-#include "image.h"
+#include "math/vector3.h"
+#include "render/image.h"
 
 // 点 p が辺 a→b のどちら側にあるか
 float edge_function(const Vector3 &a, const Vector3 &b, const Vector3 &p);

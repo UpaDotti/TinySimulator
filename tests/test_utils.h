@@ -1,9 +1,9 @@
 #pragma once
 #include <cmath>
-#include "vector3.h"
-#include "vector4.h"
-#include "matrix4.h"
-#include "quaternion.h"
+#include "math/vector3.h"
+#include "math/vector4.h"
+#include "math/matrix4.h"
+#include "math/quaternion.h"
 
 // 許容誤差の中で等しいか確かめる
 inline bool is_nearly_equal(float actual, float expected)
