@@ -21,7 +21,8 @@ endif()
 # コードをライブラリにまとめる
 add_library(math_utils
     src/math/math_utils.cpp src/math/vector3.cpp src/math/matrix4.cpp src/math/quaternion.cpp
-    src/render/camera.cpp src/render/image.cpp src/render/ppm.cpp src/render/rasterizer.cpp src/render/projection.cpp)
+    src/render/camera.cpp src/render/image.cpp src/render/ppm.cpp src/render/rasterizer.cpp src/render/projection.cpp
+    src/scene/scene_object.cpp)
 
 # ヘッダーを簡単に見つけられるようにする
 target_include_directories(math_utils PUBLIC src)
@@ -40,6 +41,7 @@ add_executable(test_image tests/render/test_image.cpp)
 add_executable(test_ppm tests/render/test_ppm.cpp)
 add_executable(test_rasterizer tests/render/test_rasterizer.cpp)
 add_executable(test_projection tests/render/test_projection.cpp)
+add_executable(test_scene_object tests/scene/test_scene_object.cpp)
 
 # ライブラリと繋ぐ
 target_link_libraries(test_math_utils PRIVATE math_utils)
@@ -51,6 +53,7 @@ target_link_libraries(test_image PRIVATE math_utils)
 target_link_libraries(test_ppm PRIVATE math_utils)
 target_link_libraries(test_rasterizer PRIVATE math_utils)
 target_link_libraries(test_projection PRIVATE math_utils)
+target_link_libraries(test_scene_object PRIVATE math_utils)
 
 # テストを有効にする
 enable_testing()
@@ -65,3 +68,4 @@ add_test(NAME test_image COMMAND test_image)
 add_test(NAME test_ppm COMMAND test_ppm)
 add_test(NAME test_rasterizer COMMAND test_rasterizer)
 add_test(NAME test_projection COMMAND test_projection)
+add_test(NAME test_scene_object COMMAND test_scene_object)
