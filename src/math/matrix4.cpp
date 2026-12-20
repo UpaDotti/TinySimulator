@@ -26,6 +26,24 @@ Vector4 multiply(const Matrix4 &matrix, const Vector4 &vector)
     return result;
 }
 
+Matrix4 multiply(const Matrix4 &left, const Matrix4 &right)
+{
+    Matrix4 result = {};
+
+    for (int row = 0; row < 4; row++)
+    {
+        for (int column = 0; column < 4; column++)
+        {
+            for (int index = 0; index < 4; index++)
+            {
+                result.elements[row][column] += left.elements[row][index] * right.elements[index][column];
+            }
+        }
+    }
+
+    return result;
+}
+
 // 平行移動
 Matrix4 translation(const Vector3 &offset)
 {

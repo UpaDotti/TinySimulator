@@ -13,6 +13,7 @@ Matrix4 identity();
 
 // 行列乗算
 Vector4 multiply(const Matrix4 &matrix, const Vector4 &vector);
+Matrix4 multiply(const Matrix4 &left, const Matrix4 &right);
 
 // 平行移動
 Matrix4 translation(const Vector3 &offset);
