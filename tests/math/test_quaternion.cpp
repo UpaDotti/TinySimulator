@@ -2,14 +2,15 @@
 #include "math/vector3.h"
 #include "math/vector4.h"
 #include "math/matrix4.h"
+#include "math/math_utils.h"
 #include "../test_utils.h"
 
 int main()
 {
     // 計算
-    Quaternion axis_angle_result = axis_angle(Vector3{0, 1, 0}, 1.5707963f);
-    Quaternion y90 = axis_angle(Vector3{0, 1, 0}, 1.5707963f);
-    Quaternion x90 = axis_angle(Vector3{1, 0, 0}, 1.5707963f);
+    Quaternion axis_angle_result = axis_angle(Vector3{0, 1, 0}, PI / 2.0f);
+    Quaternion y90 = axis_angle(Vector3{0, 1, 0}, PI / 2.0f);
+    Quaternion x90 = axis_angle(Vector3{1, 0, 0}, PI / 2.0f);
     Quaternion multiply_y_result = multiply(y90, y90);
     Quaternion multiply_x_result = multiply(x90, x90);
     Vector3 rotate_right_result = rotate(y90, Vector3{1, 0, 0});

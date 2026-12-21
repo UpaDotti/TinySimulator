@@ -2,6 +2,7 @@
 #include "math/matrix4.h"
 #include "math/vector3.h"
 #include "math/vector4.h"
+#include "math/math_utils.h"
 #include "../test_utils.h"
 
 int main()
@@ -16,7 +17,7 @@ int main()
     Vector4 side_result = multiply(side_view, Vector4{3, 0, -2, 1});
 
     // 透視投影: 視野 90 度、正方形、near 1、far 3
-    Matrix4 projection = perspective(3.14159265f / 2.0f, 1.0f, 1.0f, 3.0f);
+    Matrix4 projection = perspective(PI / 2.0f, 1.0f, 1.0f, 3.0f);
     Vector4 near_result = multiply(projection, Vector4{0, 0, 1, 1});
     Vector4 far_result = multiply(projection, Vector4{0, 0, 3, 1});
     Vector4 corner_result = multiply(projection, Vector4{1, 1, 1, 1});
@@ -24,7 +25,7 @@ int main()
     // Unity と比べる: (1, 2, -3) から原点を見る
     Matrix4 unity_view = look_at(Vector3{1, 2, -3}, Vector3{0, 0, 0}, Vector3{0, 1, 0});
     // Unity と比べる: 視野 60 度（π/3）、16:9、near 0.3、far 100
-    Matrix4 unity_projection = perspective(3.14159265f / 3.0f, 16.0f / 9.0f, 0.3f, 100.0f);
+    Matrix4 unity_projection = perspective(PI / 3.0f, 16.0f / 9.0f, 0.3f, 100.0f);
 
     // 期待値
     // 手計算: 原点はカメラの前に 5

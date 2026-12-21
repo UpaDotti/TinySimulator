@@ -2,6 +2,7 @@
 #include "render/image.h"
 #include "math/vector3.h"
 #include "math/matrix4.h"
+#include "math/math_utils.h"
 #include "render/camera.h"
 #include "render/rasterizer.h"
 #include "render/projection.h"
@@ -21,7 +22,7 @@ int main()
     Matrix4 view = look_at(Vector3{0, 0, -3}, Vector3{0, 0, 0}, Vector3{0, 1, 0});
 
     // 投影: 視野 60°、正方形、near 0.1、far 100
-    Matrix4 projection = perspective(3.14159265f / 3.0f, 1, 0.1, 100);
+    Matrix4 projection = perspective(PI / 3.0f, 1, 0.1, 100);
 
     // 3D の頂点を画面の位置に変える
     Vector3 screen_top = project_to_screen(top, view, projection, 200, 200);

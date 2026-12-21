@@ -1,5 +1,6 @@
 #include "render/camera.h"
 #include "render/projection.h"
+#include "math/math_utils.h"
 #include "../test_utils.h"
 
 int main()
@@ -14,7 +15,7 @@ int main()
 
     // ワールド → 画面: z = -5 から原点を見るカメラ、視野 90°、near 1、far 10
     Matrix4 view = look_at({0, 0, -5}, {0, 0, 0}, {0, 1, 0});
-    Matrix4 projection = perspective(3.14159265f / 2.0f, 1.0f, 1.0f, 10.0f);
+    Matrix4 projection = perspective(PI / 2.0f, 1.0f, 1.0f, 10.0f);
     Vector3 origin_result = project_to_screen({0, 0, 0}, view, projection, width, height);
     Vector3 corner_result = project_to_screen({1, 1, 0}, view, projection, width, height);
 

@@ -3,6 +3,7 @@
 #include "math/vector4.h"
 #include "math/matrix4.h"
 #include "math/quaternion.h"
+#include "math/math_utils.h"
 #include "../test_utils.h"
 
 // 物体の原点がワールドのどこにあるかを求める
@@ -28,7 +29,7 @@ int main()
     // 計算: 親を Y 軸まわりに 90° 回す
     SceneObject rotated_parent;
     rotated_parent.local_position = {2, 0, 0};
-    rotated_parent.local_rotation = axis_angle(Vector3{0, 1, 0}, 1.5707963f);
+    rotated_parent.local_rotation = axis_angle(Vector3{0, 1, 0}, PI / 2.0f);
     SceneObject rotated_child;
     rotated_child.local_position = {1, 0, 0};
     rotated_child.parent = &rotated_parent;
