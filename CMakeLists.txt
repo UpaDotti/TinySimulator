@@ -21,7 +21,7 @@ endif()
 # コードをライブラリにまとめる
 add_library(math_utils
     src/math/math_utils.cpp src/math/vector3.cpp src/math/matrix4.cpp src/math/quaternion.cpp
-    src/render/camera.cpp src/render/image.cpp src/render/ppm.cpp src/render/rasterizer.cpp src/render/projection.cpp
+    src/render/camera.cpp src/render/image.cpp src/render/depth_buffer.cpp src/render/ppm.cpp src/render/rasterizer.cpp src/render/projection.cpp
     src/scene/scene_object.cpp src/scene/mesh.cpp src/scene/clock.cpp)
 
 # ヘッダーを簡単に見つけられるようにする
@@ -38,6 +38,7 @@ add_executable(test_matrix4 tests/math/test_matrix4.cpp)
 add_executable(test_quaternion tests/math/test_quaternion.cpp)
 add_executable(test_camera tests/render/test_camera.cpp)
 add_executable(test_image tests/render/test_image.cpp)
+add_executable(test_depth_buffer tests/render/test_depth_buffer.cpp)
 add_executable(test_ppm tests/render/test_ppm.cpp)
 add_executable(test_rasterizer tests/render/test_rasterizer.cpp)
 add_executable(test_projection tests/render/test_projection.cpp)
@@ -52,6 +53,7 @@ target_link_libraries(test_matrix4 PRIVATE math_utils)
 target_link_libraries(test_quaternion PRIVATE math_utils)
 target_link_libraries(test_camera PRIVATE math_utils)
 target_link_libraries(test_image PRIVATE math_utils)
+target_link_libraries(test_depth_buffer PRIVATE math_utils)
 target_link_libraries(test_ppm PRIVATE math_utils)
 target_link_libraries(test_rasterizer PRIVATE math_utils)
 target_link_libraries(test_projection PRIVATE math_utils)
@@ -69,6 +71,7 @@ add_test(NAME test_matrix4 COMMAND test_matrix4)
 add_test(NAME test_quaternion COMMAND test_quaternion)
 add_test(NAME test_camera COMMAND test_camera)
 add_test(NAME test_image COMMAND test_image)
+add_test(NAME test_depth_buffer COMMAND test_depth_buffer)
 add_test(NAME test_ppm COMMAND test_ppm)
 add_test(NAME test_rasterizer COMMAND test_rasterizer)
 add_test(NAME test_projection COMMAND test_projection)
