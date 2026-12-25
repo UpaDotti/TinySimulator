@@ -41,6 +41,9 @@ ctest --test-dir build -C Debug
 # 実行: 3D の三角形を描き、実行したフォルダに triangle.ppm を保存する
 .\build\Debug\rasterizer.exe
 
+# 実行: 親子の立方体が動く連続画像を描き、実行したフォルダに frame_000.ppm〜frame_059.ppm を保存する
+.\build\Debug\animation.exe
+
 # 変換: README に載せるため、PPM を PNG に変える（Python と Pillow を使う）
 python -c "from PIL import Image; Image.open('triangle.ppm').save('docs/images/triangle.png')"
 ```
